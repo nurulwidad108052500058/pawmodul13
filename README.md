@@ -1,4 +1,4 @@
-# Modul 11 - Database Tahap Dasar di Laravel 13
+# Modul 13 - Authentication Login dan Logout di Laravel 13
 
 Project Praktikum Pengembangan Aplikasi Web.
 
@@ -8,24 +8,22 @@ Project Praktikum Pengembangan Aplikasi Web.
 
 ## Project Features
 
-- Employee List
-- Create Employee
-- Employee Detail
-- Edit Employee
-- Update Employee
-- Delete Employee
-- Form Validation
-- Database Migration
-- Database Seeder
-- Query Builder
+- User Seeder
+- Authentication Login
+- Authentication Logout
+- Middleware Auth dan Guest
+- Remember Me
+- Login Throttle
+- User Profile
+- Employee Management
 
 ## How to Run
 
-1. Install project dependencies using `composer install`.
-2. Copy `.env.example` to `.env`.
-3. Configure the database in the `.env` file.
-4. Generate application key using `php artisan key:generate`.
-5. Run database migration and seeder using `php artisan migrate:fresh --seed`.
-6. Install frontend dependencies using `npm install`.
-7. Run Vite using `npm run dev`.
-8. Run Laravel using `php artisan serve`.
+1. Install dependencies menggunakan `composer install`.
+2. Salin `.env.example` menjadi `.env`.
+3. Atur konfigurasi database pada file `.env`.
+4. Generate application key dengan `php artisan key:generate`.
+5. Jalankan migration dan seeder dengan `php artisan migrate:fresh --seed`.
+6. Install frontend dependencies dengan `npm install`.
+7. Jalankan Vite dengan `npm run dev`.
+8. Jalankan Laravel dengan `php artisan serve`.
